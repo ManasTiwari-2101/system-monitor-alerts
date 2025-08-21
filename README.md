@@ -1,11 +1,7 @@
 # system-monitor-alerts
+-------
 A Python-based system monitoring tool that tracks CPU and memory usage,  logs activity, and sends email alerts when usage exceeds thresholds.
 ------
-Got it ✅ That’s a nice way to present your repo as both **educational** and a **personal learning journal**.
-Here’s a ready-to-paste section for your `README.md`:
-
----
-
 ## 📖 About This Repository
 
 This is an **educational mini project** I created during my **GeeksforGeeks DevOps course**.
